@@ -1,0 +1,8 @@
+# 本脚本仅使用 Python 标准库（argparse / os / subprocess / urllib / re / json / time），
+# 不需要通过 pip 安装任何第三方 Python 包。
+#
+# 外部依赖为系统级工具与模型，不在此列：
+#   - ffmpeg（full_build，含 libx264、libass）
+#   - CrispASR CPU 版（whisper.cpp 后端）
+#   - LM Studio 加载的 Index-Translate 翻译模型
+# 详见 docs/字幕流水线使用说明.md。

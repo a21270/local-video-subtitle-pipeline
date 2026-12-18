@@ -1,0 +1,22 @@
+# ---- 模型与中间音频（不打包进仓库）----
+*.gguf
+*.ggml
+*.bin
+*.wav
+*.16k.wav
+
+# ---- 样片与成品视频（只保留 examples/ 下的 SRT 样例）----
+*.mp4
+*.mkv
+!examples/*.srt
+
+# ---- Python 本地环境 ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- 编辑器 / 系统杂项 ----
+.DS_Store
+Thumbs.db
